@@ -36,7 +36,7 @@ def build_for_gcs():
                         <ul>
                             <li><strong>Trade</strong><span>Framing / rough carpentry</span></li>
                             <li><strong>Units framed</strong><span>1,000+</span></li>
-                            <li><strong>Markets</strong><span>MN · ND · WI · MT</span></li>
+                            <li><strong>Licensed in</strong><span>Minnesota, North Dakota &amp; Montana</span></li>
                             <li><strong>Bid response</strong><span>24 hours</span></li>
                             <li><strong>Email</strong><span><a href="mailto:Office@edgeenterprise.net" style="color:var(--primary)">rtrigueros@…</a></span></li>
                         </ul>
@@ -236,26 +236,25 @@ def build_rogers_case():
 def build_locations_index():
     body = hero("SERVICE AREAS",
                 'Where We <span class="text-accent">Frame</span>',
-                "183 cities across four states — pick your state to find local specs, FAQs, and every service we offer in your market.") + """
+                "Montana, North Dakota, and Minnesota — pick a state to find local specs, FAQs, and every service we offer in that market.") + """
     <section class="section section-city-nearby">
         <div class="container">
             <div class="city-nearby-grid">
-                <a href="/locations/minnesota.html" class="city-nearby-card"><span class="city-nearby-state">MN</span><h3>Minnesota — HQ</h3><span class="city-nearby-arrow">→</span></a>
-                <a href="/locations/north-dakota.html" class="city-nearby-card"><span class="city-nearby-state">ND</span><h3>North Dakota</h3><span class="city-nearby-arrow">→</span></a>
-                <a href="/locations/wisconsin.html" class="city-nearby-card"><span class="city-nearby-state">WI</span><h3>Wisconsin</h3><span class="city-nearby-arrow">→</span></a>
                 <a href="/locations/montana.html" class="city-nearby-card"><span class="city-nearby-state">MT</span><h3>Montana</h3><span class="city-nearby-arrow">→</span></a>
+                <a href="/locations/north-dakota.html" class="city-nearby-card"><span class="city-nearby-state">ND</span><h3>North Dakota — Horace office</h3><span class="city-nearby-arrow">→</span></a>
+                <a href="/locations/minnesota.html" class="city-nearby-card"><span class="city-nearby-state">MN</span><h3>Minnesota — HQ</h3><span class="city-nearby-arrow">→</span></a>
             </div>
         </div>
     </section>""" + CTA_BAND
-    write("locations/index.html", head("Service Areas — MN, ND, WI, MT | Edge Enterprise LLC",
-                                       "Edge Enterprise frames in 183 cities across Minnesota, North Dakota, Wisconsin, and Montana. Find your city for local framing specs and FAQs.",
+    write("locations/index.html", head("Service Areas — Montana, North Dakota & Minnesota | Edge Enterprise LLC",
+                                       "Edge Enterprise frames across Montana, North Dakota, and Minnesota. Find your state for local specs and FAQs.",
                                        "locations/index.html") + NAV + body + FOOTER)
 
 
 def build_faq():
     faqs = [
         ("What areas does Edge Enterprise serve?",
-         "We're headquartered in Long Prairie, Minnesota with a satellite presence in Horace, North Dakota. Our crews frame across Minnesota, North Dakota, Wisconsin, and Montana — 183 cities and counting — and we travel nationwide for the right project."),
+         "We're headquartered in Long Prairie, Minnesota with a satellite office in Horace, North Dakota. Our crews frame across Montana, North Dakota, and Minnesota."),
         ("What types of framing do you do?",
          "Full-scope structural framing: commercial wood and light-gauge steel framing, multi-family (apartments, townhomes, senior living), custom homes, framing subcontracting for GCs, finished carpentry, window installation, and weather-barrier packages (Zip System and housewrap) — turn-key framed shells under one subcontract."),
         ("How big are the projects you take on?",

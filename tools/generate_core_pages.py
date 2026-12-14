@@ -46,7 +46,7 @@ FOOTER = """
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img src="/logo.png" alt="Edge Enterprise LLC" class="footer-logo">
-                    <p>Professional construction services built on integrity, precision, and excellence. Serving clients nationwide from our Minnesota &amp; North Dakota headquarters.</p>
+                    <p>Professional construction services built on integrity, precision, and excellence. Licensed in Minnesota, North Dakota &amp; Montana. Crews travel across all three states from our Long Prairie, MN headquarters and Horace, ND office.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
@@ -64,7 +64,6 @@ FOOTER = """
                     <h4>Service Areas</h4>
                     <a href="/locations/minnesota.html">Minnesota</a>
                     <a href="/locations/north-dakota.html">North Dakota</a>
-                    <a href="/locations/wisconsin.html">Wisconsin</a>
                     <a href="/locations/montana.html">Montana</a>
                 </div>
                 <div class="footer-links">
@@ -77,7 +76,7 @@ FOOTER = """
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Edge Enterprise LLC. All rights reserved.</p>
-                <p>Licensed &amp; Insured · HQ Long Prairie, MN · Crews serving MN, ND, WI &amp; MT · COI available on request</p>            </div>
+                <p>Licensed in Minnesota, North Dakota &amp; Montana · Crews travel across all three states · HQ Long Prairie, MN · Office in Horace, ND · COI available on request</p>            </div>
             <div style="text-align:center;padding:16px 0 0;font-size:12px;color:var(--gray);">Designed &amp; Built by <a href="https://stylemarking.com" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:none;font-weight:500;">StyleMarking.com</a></div>
         </div>
     </footer>
@@ -177,7 +176,7 @@ def build_about():
                     <div class="city-context-body">
                         <p>Edge Enterprise LLC is a family-owned construction company rooted in precision, quality, and an unwavering work ethic. For more than 25 years our crews have framed the buildings people live, work, and heal in — from large-scale apartment communities and senior living campuses to commercial structures and complex custom homes across the Upper Midwest and Mountain West.</p>
                         <p>We specialize in commercial wood and steel framing, and multi-family is our core: more than 1,000 units framed, including 45th Street Apartments, ENVY, EOLA, Oxbow Heights, and the Rogers Senior Living &amp; Senior Center. We work as a trusted framing subcontractor for repeat general contractor partners — Comeland Builders, Gast Construction, and Miller Architects &amp; Builders — and directly with owners on design-build work.</p>
-                        <p>Headquartered in Long Prairie, Minnesota with a satellite presence in Horace, North Dakota, we serve builders across Minnesota, North Dakota, Wisconsin, and Montana — and travel nationwide for the right project. Our promise is simple: frame it straight, frame it on schedule, and leave every GC glad they hired us.</p>
+                        <p>Headquartered in Long Prairie, Minnesota with a satellite office in Horace, North Dakota, we are licensed in Minnesota, North Dakota, and Montana. Our crews travel across all three states. Our promise is simple: frame it straight, frame it on schedule, and leave every GC glad they hired us.</p>
                     </div>
                 </div>
                 <aside class="city-context-side">
@@ -189,7 +188,7 @@ def build_about():
                             <li><strong>Units framed</strong><span>1,000+</span></li>
                             <li><strong>Headquarters</strong><span>Long Prairie, MN</span></li>
                             <li><strong>Satellite</strong><span>Horace, ND</span></li>
-                            <li><strong>Licensed &amp; insured</strong><span>MN · ND · WI · MT</span></li>
+                            <li><strong>Licensed in</strong><span>Minnesota, North Dakota &amp; Montana</span></li>
                         </ul>
                     </div>
                 </aside>
@@ -210,7 +209,7 @@ def build_about():
         </div>
     </section>""" + CTA_BAND
     write("about.html", head("About Us | Family-Owned Commercial Framing | Edge Enterprise LLC",
-                             "Edge Enterprise LLC is a family-owned commercial framing company with 25+ years of experience and 1,000+ multi-family units framed across MN, ND, WI, and MT.",
+                             "Edge Enterprise LLC is a family-owned commercial framing company with 25+ years of experience and 1,000+ multi-family units framed across Montana, North Dakota, and Minnesota.",
                              "about.html", schema) + NAV + body + FOOTER)
 
 
@@ -238,17 +237,17 @@ def build_services():
       "@type": "Service",
       "provider": { "@type": "GeneralContractor", "name": "Edge Enterprise LLC", "url": "https://edgeenterprise.net/" },
       "serviceType": "Commercial Framing",
-      "areaServed": ["Minnesota", "North Dakota", "Wisconsin", "Montana"]
+      "areaServed": ["Montana", "North Dakota", "Minnesota"]
     }"""
     body = hero("WHAT WE DO",
                 'Framing Services <span class="text-accent">Done Right</span>',
-                "Full-scope structural framing — commercial, multi-family, custom residential, and finished carpentry — across Minnesota, North Dakota, Wisconsin, and Montana.") + f"""
+                "Full-scope structural framing — commercial, multi-family, custom residential, and finished carpentry — across Montana, North Dakota, and Minnesota.") + f"""
     <section class="section section-city-why">
         <div class="container">
             <div class="section-header">
                 <span class="section-label">SERVICES</span>
                 <h2 class="section-title">Seven Trades. <span class="text-accent">One Sub.</span></h2>
-                <p class="section-subtitle">Every service links to city-by-city pages with local specs and FAQs for all 183 cities we serve.</p>
+                <p class="section-subtitle">Every service links to city pages with local specs and FAQs across Montana, North Dakota, and Minnesota.</p>
             </div>
             <div class="city-why-grid">
 {cards}
@@ -256,7 +255,7 @@ def build_services():
         </div>
     </section>""" + CTA_BAND
     write("services.html", head("Framing Services | Commercial, Multi-Family, Steel & Wood | Edge Enterprise LLC",
-                                "Commercial framing, wood & steel framing, multi-family construction, framing subcontracting, custom home framing, and finished carpentry across MN, ND, WI & MT.",
+                                "Commercial framing, wood and steel framing, multi-family construction, framing subcontracting, custom home framing, and finished carpentry across Montana, North Dakota, and Minnesota.",
                                 "services.html", schema) + NAV + body + FOOTER)
 
 
@@ -363,7 +362,7 @@ def build_contact():
         </div>
     </section>"""
     write("contact.html", head("Contact Us | Free Framing Estimates | Edge Enterprise LLC",
-                               "Contact Edge Enterprise LLC for commercial framing, multi-family, and finished carpentry estimates in MN, ND, WI & MT. Send your plans through our form and one of us will call or email you back within one business day.",
+                               "Contact Edge Enterprise LLC for commercial framing, multi-family, and finished carpentry estimates in Montana, North Dakota, and Minnesota. Send your plans through our form and one of us will call or email you back within one business day.",
                                "contact.html", schema) + NAV + body + HUMAN_CHECK_JS + FOOTER)
 
     # thank-you + application-received pages
@@ -405,7 +404,7 @@ POSTS = [
 <li>Light-gauge steel framing: typically 10–25% above comparable wood, narrowing on repetitive commercial interiors.</li>
 <li>Deflection, fire-rating, and insurance requirements can flip the math — run both numbers on borderline projects.</li>
 </ul>
-<p>Planning a commercial or multi-family build in Minnesota, North Dakota, Wisconsin, or Montana? <a href="/contact.html">Send us your plans</a> — we frame both systems and will give you an honest comparison rather than steering you to the only thing we sell.</p>""",
+<p>Planning a commercial or multi-family build in Minnesota, North Dakota, or Montana? <a href="/contact.html">Send us your plans</a> — we frame both systems and will give you an honest comparison rather than steering you to the only thing we sell.</p>""",
     },
     {
         "slug": "commercial-framing-cost-guide",
@@ -460,7 +459,7 @@ POSTS = [
 <li>What crew size will you commit, and what's your weekly production plan?</li>
 <li>Can you show completed turn-key projects at this scale?</li>
 </ul>
-<p>Edge Enterprise delivers turn-key commercial framing — wood and metal framing, finished carpentry, windows, and housewrap — across Minnesota, North Dakota, Wisconsin, and Montana. <a href="/projects.html">See our completed work</a> or <a href="/contact.html">request a bid</a>.</p>""",
+<p>Edge Enterprise delivers turn-key commercial framing — wood and metal framing, finished carpentry, windows, and housewrap — across Minnesota, North Dakota, and Montana. <a href="/projects.html">See our completed work</a> or <a href="/contact.html">request a bid</a>.</p>""",
     },
     {
         "slug": "multi-family-framing-schedule",
@@ -498,7 +497,7 @@ POSTS = [
 <ul>
 <li>Zip panels cost more per sheet than OSB + Tyvek, but remove a whole installation step and trade.</li>
 <li>On multi-family, Zip's instant dry-in routinely buys back 1–2 weeks of schedule vs. wrap-behind-the-framer sequencing.</li>
-<li>On wind-exposed sites (western MN, the Dakotas), taped panels shrug off gusts that destroy unclad wrap.</li>
+<li>On wind-exposed sites (western Minnesota and North Dakota), taped panels shrug off gusts that destroy unclad wrap.</li>
 </ul>
 <h2>Our bottom line</h2>
 <p>Production multi-family on a tight schedule: Zip, taped by trained crews, rolled and inspected. Budget-driven projects with experienced siding contractors right behind the framer: Tyvek remains excellent value. Either way, the warranty follows the installation quality — which is why window and WRB installation belongs in the framing subcontract, not split across three trades.</p>
@@ -527,7 +526,7 @@ POSTS = [
 </ol>
 <h2>The one-question shortcut</h2>
 <p>If you only ask one thing: <em>"Which GCs hire you again and again — and can I call them?"</em> Everything else shows up in that answer.</p>
-<p>Edge Enterprise works as a framing subcontractor for repeat GC partners across MN, ND, WI, and MT — Comeland Builders, Gast Construction, and Miller Architects &amp; Builders among them. <a href="/contact.html">Request our qualification package</a> and put us through this exact checklist.</p>""",
+<p>Edge Enterprise works as a framing subcontractor for repeat GC partners across Minnesota, North Dakota, and Montana — Comeland Builders, Gast Construction, and Miller Architects &amp; Builders among them. <a href="/contact.html">Request our qualification package</a> and put us through this exact checklist.</p>""",
     },
 ]
 
@@ -611,7 +610,7 @@ def build_blog():
                             <li><strong>Trade</strong><span>Commercial framing</span></li>
                             <li><strong>Experience</strong><span>25+ years</span></li>
                             <li><strong>Units framed</strong><span>1,000+</span></li>
-                            <li><strong>Service area</strong><span>MN · ND · WI · MT</span></li>
+                            <li><strong>Licensed in</strong><span>Minnesota, North Dakota &amp; Montana</span></li>
                             <li><strong>Estimates</strong><span><a href="/contact.html" style="color:var(--primary)">Free →</a></span></li>
                         </ul>
                     </div>
