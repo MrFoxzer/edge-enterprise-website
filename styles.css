@@ -450,6 +450,9 @@ body.cursor-hover .cursor-ring {
     margin-bottom: 40px;
     font-weight: 300;
     letter-spacing: 0.5px;
+    max-width: 740px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .hero-ctas {
@@ -1457,9 +1460,9 @@ body.cursor-hover .cursor-ring {
 
 .service-areas-states {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 32px;
-    margin-top: 40px;
+    margin-top: 8px;
 }
 
 .service-areas-state {
@@ -1530,6 +1533,177 @@ body.cursor-hover .cursor-ring {
 
 .service-areas-city:hover::after {
     opacity: 1;
+}
+
+/* ---------- Where We Build map ---------- */
+.where-header {
+    margin-bottom: 48px;
+}
+
+.where-lead {
+    max-width: 760px;
+}
+
+.where-map-card {
+    position: relative;
+    background:
+        radial-gradient(circle at 18% 42%, rgba(242, 111, 47, 0.16), transparent 42%),
+        radial-gradient(circle at 80% 58%, rgba(212, 168, 83, 0.14), transparent 46%),
+        var(--dark-3);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 28px 28px 8px;
+    margin-bottom: 36px;
+    overflow: hidden;
+}
+
+.where-map-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at center, black 20%, transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 78%);
+    pointer-events: none;
+}
+
+.where-map-frame {
+    position: relative;
+    z-index: 1;
+}
+
+.where-map {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.where-state-label {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(14px, 1.6vw, 22px);
+    letter-spacing: 0.18em;
+    color: #0A0A0A;
+    pointer-events: none;
+    text-shadow: 0 1px 0 rgba(245, 240, 232, 0.35);
+}
+
+.where-pin {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.where-pin-dot {
+    display: block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #F5F0E8;
+    border: 2px solid #F26F2F;
+    box-shadow: 0 0 0 6px rgba(242, 111, 47, 0.28);
+}
+
+.where-pin-hq {
+    width: 16px;
+    height: 16px;
+}
+
+.where-pin-hq .where-pin-dot {
+    width: 16px;
+    height: 16px;
+    border-color: #0A0A0A;
+    box-shadow: 0 0 0 7px rgba(212, 168, 83, 0.45);
+}
+
+.where-pin-label {
+    position: absolute;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 148px;
+    padding: 8px 12px;
+    background: rgba(10, 10, 10, 0.9);
+    border: 1px solid rgba(212, 168, 83, 0.4);
+    border-radius: 10px;
+    white-space: nowrap;
+    box-shadow: var(--shadow-sm);
+}
+
+.where-pin-hq .where-pin-label {
+    left: calc(100% + 14px);
+    transform: translateY(-50%);
+}
+
+.where-pin-office .where-pin-label {
+    right: calc(100% + 14px);
+    transform: translateY(-50%);
+}
+
+.where-pin-label strong {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.where-pin-label span {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+.where-legend {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 36px;
+    justify-content: center;
+    padding: 8px 8px 20px;
+}
+
+.where-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.where-legend-item strong {
+    display: block;
+    font-size: 14px;
+    color: var(--white);
+}
+
+.where-legend-item span {
+    display: block;
+    font-size: 13px;
+    color: var(--gray-light);
+}
+
+.where-legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #F5F0E8;
+    border: 2px solid #F26F2F;
+    box-shadow: 0 0 0 4px rgba(242, 111, 47, 0.25);
+    flex-shrink: 0;
+}
+
+.where-legend-dot-hq {
+    border-color: #D4A853;
+    box-shadow: 0 0 0 4px rgba(212, 168, 83, 0.35);
 }
 
 /* ---------- City Page Layout ---------- */
@@ -1890,7 +2064,7 @@ body.cursor-hover .cursor-ring {
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
     .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
     .footer-grid { grid-template-columns: repeat(2, 1fr); }
-    .service-areas-states { grid-template-columns: repeat(2, 1fr); }
+    .service-areas-states { grid-template-columns: repeat(3, 1fr); }
     .city-context-grid { grid-template-columns: 1fr; gap: 40px; }
     .city-spec-card { position: static; }
     .city-why-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1944,6 +2118,10 @@ body.cursor-hover .cursor-ring {
     .about-image { height: 350px; }
 
     .service-areas-states { grid-template-columns: 1fr; gap: 18px; }
+    .where-map-card { padding: 12px 8px 4px; }
+    .where-pin-label { display: none; }
+    .where-state-label { font-size: 12px; letter-spacing: 0.12em; }
+    .where-legend { flex-direction: column; align-items: flex-start; padding: 4px 12px 18px; gap: 14px; }
     .city-hero { padding: calc(var(--nav-height) + 60px) 0 70px; }
     .city-hero-meta { flex-direction: column; align-items: flex-start; gap: 10px; padding: 18px 20px; }
     .city-hero-divider { display: none; }

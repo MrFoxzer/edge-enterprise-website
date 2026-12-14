@@ -46,7 +46,7 @@ FOOTER = """
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img src="/logo.png" alt="Edge Enterprise LLC" class="footer-logo">
-                    <p>Professional construction services built on integrity, precision, and excellence. Serving clients nationwide from our Minnesota &amp; North Dakota headquarters.</p>
+                    <p>Professional construction services built on integrity, precision, and excellence. Framing across Montana, North Dakota, and Minnesota from our Long Prairie, MN headquarters and Horace, ND office.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
@@ -64,7 +64,6 @@ FOOTER = """
                     <h4>Service Areas</h4>
                     <a href="/locations/minnesota.html">Minnesota</a>
                     <a href="/locations/north-dakota.html">North Dakota</a>
-                    <a href="/locations/wisconsin.html">Wisconsin</a>
                     <a href="/locations/montana.html">Montana</a>
                 </div>
                 <div class="footer-links">
@@ -77,7 +76,7 @@ FOOTER = """
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Edge Enterprise LLC. All rights reserved.</p>
-                <p>Licensed &amp; Insured · HQ Long Prairie, MN · Crews serving MN, ND, WI &amp; MT · COI available on request</p>            </div>
+                <p>Licensed &amp; Insured · HQ Long Prairie, MN · Building in Montana, North Dakota &amp; Minnesota · COI available on request</p>            </div>
             <div style="text-align:center;padding:16px 0 0;font-size:12px;color:var(--gray);">Designed &amp; Built by <a href="https://stylemarking.com" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:none;font-weight:500;">StyleMarking.com</a></div>
         </div>
     </footer>
@@ -177,7 +176,7 @@ def build_about():
                     <div class="city-context-body">
                         <p>Edge Enterprise LLC is a family-owned construction company rooted in precision, quality, and an unwavering work ethic. For more than 25 years our crews have framed the buildings people live, work, and heal in — from large-scale apartment communities and senior living campuses to commercial structures and complex custom homes across the Upper Midwest and Mountain West.</p>
                         <p>We specialize in commercial wood and steel framing, and multi-family is our core: more than 1,000 units framed, including 45th Street Apartments, ENVY, EOLA, Oxbow Heights, and the Rogers Senior Living &amp; Senior Center. We work as a trusted framing subcontractor for repeat general contractor partners — Comeland Builders, Gast Construction, and Miller Architects &amp; Builders — and directly with owners on design-build work.</p>
-                        <p>Headquartered in Long Prairie, Minnesota with a satellite presence in Horace, North Dakota, we serve builders across Minnesota, North Dakota, Wisconsin, and Montana — and travel nationwide for the right project. Our promise is simple: frame it straight, frame it on schedule, and leave every GC glad they hired us.</p>
+                        <p>Headquartered in Long Prairie, Minnesota with a satellite office in Horace, North Dakota, we frame across Montana, North Dakota, and Minnesota. Our promise is simple: frame it straight, frame it on schedule, and leave every GC glad they hired us.</p>
                     </div>
                 </div>
                 <aside class="city-context-side">
@@ -210,7 +209,7 @@ def build_about():
         </div>
     </section>""" + CTA_BAND
     write("about.html", head("About Us | Family-Owned Commercial Framing | Edge Enterprise LLC",
-                             "Edge Enterprise LLC is a family-owned commercial framing company with 25+ years of experience and 1,000+ multi-family units framed across MN, ND, WI, and MT.",
+                             "Edge Enterprise LLC is a family-owned commercial framing company with 25+ years of experience and 1,000+ multi-family units framed across Montana, North Dakota, and Minnesota.",
                              "about.html", schema) + NAV + body + FOOTER)
 
 
@@ -238,17 +237,17 @@ def build_services():
       "@type": "Service",
       "provider": { "@type": "GeneralContractor", "name": "Edge Enterprise LLC", "url": "https://edgeenterprise.net/" },
       "serviceType": "Commercial Framing",
-      "areaServed": ["Minnesota", "North Dakota", "Wisconsin", "Montana"]
+      "areaServed": ["Montana", "North Dakota", "Minnesota"]
     }"""
     body = hero("WHAT WE DO",
                 'Framing Services <span class="text-accent">Done Right</span>',
-                "Full-scope structural framing — commercial, multi-family, custom residential, and finished carpentry — across Minnesota, North Dakota, Wisconsin, and Montana.") + f"""
+                "Full-scope structural framing — commercial, multi-family, custom residential, and finished carpentry — across Montana, North Dakota, and Minnesota.") + f"""
     <section class="section section-city-why">
         <div class="container">
             <div class="section-header">
                 <span class="section-label">SERVICES</span>
                 <h2 class="section-title">Seven Trades. <span class="text-accent">One Sub.</span></h2>
-                <p class="section-subtitle">Every service links to city-by-city pages with local specs and FAQs for all 183 cities we serve.</p>
+                <p class="section-subtitle">Every service links to city pages with local specs and FAQs across Montana, North Dakota, and Minnesota.</p>
             </div>
             <div class="city-why-grid">
 {cards}
@@ -256,7 +255,7 @@ def build_services():
         </div>
     </section>""" + CTA_BAND
     write("services.html", head("Framing Services | Commercial, Multi-Family, Steel & Wood | Edge Enterprise LLC",
-                                "Commercial framing, wood & steel framing, multi-family construction, framing subcontracting, custom home framing, and finished carpentry across MN, ND, WI & MT.",
+                                "Commercial framing, wood and steel framing, multi-family construction, framing subcontracting, custom home framing, and finished carpentry across Montana, North Dakota, and Minnesota.",
                                 "services.html", schema) + NAV + body + FOOTER)
 
 
@@ -363,7 +362,7 @@ def build_contact():
         </div>
     </section>"""
     write("contact.html", head("Contact Us | Free Framing Estimates | Edge Enterprise LLC",
-                               "Contact Edge Enterprise LLC for commercial framing, multi-family, and finished carpentry estimates in MN, ND, WI & MT. Send your plans through our form and one of us will call or email you back within one business day.",
+                               "Contact Edge Enterprise LLC for commercial framing, multi-family, and finished carpentry estimates in Montana, North Dakota, and Minnesota. Send your plans through our form and one of us will call or email you back within one business day.",
                                "contact.html", schema) + NAV + body + HUMAN_CHECK_JS + FOOTER)
 
     # thank-you + application-received pages
