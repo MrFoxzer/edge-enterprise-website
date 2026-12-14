@@ -89,7 +89,7 @@ def build_post(p, all_posts):
                             <li><strong>Trade</strong><span>Commercial framing</span></li>
                             <li><strong>Experience</strong><span>25+ years</span></li>
                             <li><strong>Units framed</strong><span>1,000+</span></li>
-                            <li><strong>Service area</strong><span>MN · ND · WI · MT</span></li>
+                            <li><strong>Licensed in</strong><span>Minnesota, North Dakota &amp; Montana</span></li>
                             <li><strong>Estimates</strong><span><a href="/contact.html" style="color:var(--primary)">Free →</a></span></li>
                         </ul>
                     </div>

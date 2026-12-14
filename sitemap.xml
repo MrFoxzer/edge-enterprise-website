@@ -463,12 +463,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -482,12 +476,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -547,12 +535,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -602,12 +584,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -673,12 +649,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -692,12 +662,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -757,12 +721,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -812,12 +770,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -919,12 +871,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -967,24 +913,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1022,18 +950,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1087,12 +1003,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1117,31 +1027,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1195,12 +1087,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1208,12 +1094,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1249,12 +1129,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1267,25 +1141,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1339,30 +1195,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1375,12 +1207,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1388,12 +1214,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1435,12 +1255,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1459,25 +1273,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1543,12 +1339,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1591,25 +1381,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1657,36 +1429,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1718,12 +1460,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/commercial-framing/winona-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/commercial-framing/wisconsin-rapids-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1795,12 +1531,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1814,12 +1544,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1879,12 +1603,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -1934,12 +1652,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2041,12 +1753,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2089,24 +1795,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2144,18 +1832,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2209,12 +1885,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2239,31 +1909,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2317,12 +1969,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2330,12 +1976,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2371,12 +2011,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2389,25 +2023,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2461,30 +2077,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2497,12 +2089,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2510,12 +2096,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2557,12 +2137,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2581,25 +2155,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2665,12 +2221,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2713,25 +2263,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2779,36 +2311,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -2840,12 +2342,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/custom-home-framing/winona-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/custom-home-framing/wisconsin-rapids-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2912,12 +2408,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/east-helena-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/eau-claire-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -3007,12 +2497,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3026,12 +2510,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3091,12 +2569,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3146,12 +2618,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3253,12 +2719,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3301,24 +2761,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3356,18 +2798,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3421,12 +2851,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3451,31 +2875,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3529,12 +2935,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3542,12 +2942,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3583,12 +2977,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3601,25 +2989,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3673,30 +3043,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3709,12 +3055,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3722,12 +3062,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3769,12 +3103,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3793,25 +3121,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3877,12 +3187,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -3925,25 +3229,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -3991,36 +3277,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4057,28 +3313,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/finished-carpentry/wisconsin-rapids-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/finished-carpentry/woodbury-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/albany-mn.html</loc>
@@ -4123,12 +3361,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4142,12 +3374,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4207,12 +3433,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4262,12 +3482,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4369,12 +3583,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4417,24 +3625,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4472,18 +3662,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4537,12 +3715,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4567,31 +3739,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4645,12 +3799,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4658,12 +3806,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4699,12 +3841,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4717,25 +3853,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4789,30 +3907,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4825,12 +3919,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4838,12 +3926,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4885,12 +3967,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -4909,25 +3985,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -4993,12 +4051,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5041,25 +4093,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5107,36 +4141,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5173,22 +4177,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/framing-subcontractor/wisconsin-rapids-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/framing-subcontractor/woodbury-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/fridley-mn.html</loc>
@@ -5228,18 +4220,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5293,12 +4273,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5317,31 +4291,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5395,12 +4351,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5408,12 +4358,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5449,12 +4393,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5467,25 +4405,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -5551,12 +4471,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/albany-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5599,12 +4513,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5618,12 +4526,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5683,12 +4585,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5738,12 +4634,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -5845,12 +4735,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5893,24 +4777,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -5948,18 +4814,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6013,12 +4867,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6043,31 +4891,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6121,12 +4951,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6134,12 +4958,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6175,12 +4993,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6193,25 +5005,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6265,30 +5059,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6301,12 +5071,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6314,12 +5078,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6361,12 +5119,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6385,25 +5137,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6469,12 +5203,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6517,25 +5245,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -6583,36 +5293,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6649,34 +5329,10 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/multi-family-framing/wisconsin-rapids-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/multi-family-framing/woodbury-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/new-ulm-mn.html</loc>
@@ -6697,12 +5353,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6710,12 +5360,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6757,12 +5401,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6781,25 +5419,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6860,12 +5480,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/shakopee-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/sheboygan-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -6955,12 +5569,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -6974,12 +5582,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7039,12 +5641,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7094,12 +5690,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7201,12 +5791,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7249,24 +5833,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7304,18 +5870,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7369,12 +5923,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7399,31 +5947,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7477,12 +6007,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7490,12 +6014,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7531,12 +6049,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7549,25 +6061,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7621,30 +6115,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7657,12 +6127,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7670,12 +6134,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7717,12 +6175,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7741,25 +6193,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7825,12 +6259,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -7873,25 +6301,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -7939,36 +6349,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8005,37 +6385,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/steel-framing/wisconsin-rapids-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/steel-framing/woodbury-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -8083,36 +6439,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8147,18 +6473,6 @@
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wisconsin-rapids-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wisconsin.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/albany-mn.html</loc>
@@ -8203,12 +6517,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/appleton-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/austin-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8222,12 +6530,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/belgrade-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/beloit-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8287,12 +6589,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/brookfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/brooklyn-center-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8342,12 +6638,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/chaska-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/chippewa-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8449,12 +6739,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/eau-claire-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/eden-prairie-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8497,24 +6781,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/fitchburg-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/fond-du-lac-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/franklin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/fridley-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8552,18 +6818,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/great-falls-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/green-bay-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/greenfield-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8617,12 +6871,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/hudson-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/hutchinson-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8647,31 +6895,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/janesville-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/kalispell-mt.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/kenosha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/kindred-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/la-crosse-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8725,12 +6955,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/madison-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/mandan-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8738,12 +6962,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/manhattan-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/manitowoc-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8779,12 +6997,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/marshfield-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/mayville-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8797,25 +7009,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/menomonee-falls-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/menomonie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/miles-city-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/milwaukee-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8869,30 +7063,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/mount-pleasant-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/neenah-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/new-berlin-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/new-richmond-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/new-ulm-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8905,12 +7075,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/oak-creek-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/oakdale-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8918,12 +7082,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/oakes-nd.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/oshkosh-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -8965,12 +7123,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/racine-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/ramsey-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -8989,25 +7141,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/rhinelander-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/rice-lake-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/richfield-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/river-falls-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -9073,12 +7207,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/sheboygan-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/shoreview-mn.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -9121,25 +7249,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/stevens-point-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/stevensville-mt.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/sun-prairie-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/superior-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -9187,36 +7297,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/waukesha-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/wausau-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/wauwatosa-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/west-allis-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/west-bend-wi.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/west-fargo-nd.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -9248,12 +7328,6 @@
   </url>
   <url>
     <loc>https://edgeenterprise.net/locations/wood-framing/winona-mn.html</loc>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://edgeenterprise.net/locations/wood-framing/wisconsin-rapids-wi.html</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

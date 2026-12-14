@@ -28,7 +28,6 @@ TODAY = date.today().isoformat()
 STATES = {
     "mn": ("Minnesota", "minnesota"),
     "nd": ("North Dakota", "north-dakota"),
-    "wi": ("Wisconsin", "wisconsin"),
     "mt": ("Montana", "montana"),
 }
 
@@ -222,6 +221,9 @@ CITIES = [
     ("Red Lodge", "mt", "Carbon", 2257, 45.1858, -109.2468),
     ("Cut Bank", "mt", "Glacier", 3056, 48.6331, -112.3261),
 ]
+# Licensed service area is Minnesota, North Dakota, and Montana. Wisconsin
+# cities stay out of the generator so a regen cannot republish them.
+CITIES = [c for c in CITIES if c[1] != "wi"]
 
 SERVICES = [
     {
@@ -518,7 +520,7 @@ def footer_block(depth):
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img src="{up}logo.png" alt="Edge Enterprise LLC" class="footer-logo">
-                    <p>Professional construction services built on integrity, precision, and excellence. Framing across Montana, North Dakota, and Minnesota from our Long Prairie, MN headquarters and Horace, ND office.</p>
+                    <p>Professional construction services built on integrity, precision, and excellence. Licensed in Minnesota, North Dakota &amp; Montana. Crews travel across all three states from our Long Prairie, MN headquarters and Horace, ND office.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
@@ -547,7 +549,7 @@ def footer_block(depth):
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Edge Enterprise LLC. All rights reserved.</p>
-                <p>Licensed &amp; Insured · HQ Long Prairie, MN · Building in Montana, North Dakota &amp; Minnesota · COI available on request</p>            </div>
+                <p>Licensed in Minnesota, North Dakota &amp; Montana · Crews travel across all three states · HQ Long Prairie, MN · Office in Horace, ND · COI available on request</p>            </div>
             <div style="text-align:center;padding:16px 0 0;font-size:12px;color:var(--gray);">Designed &amp; Built by <a href="https://stylemarking.com" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:none;font-weight:500;">StyleMarking.com</a></div>
         </div>
     </footer>
@@ -994,10 +996,10 @@ def build_state_hub(st, cities_by_state):
 
 def build_service_hub(svc, cities_by_state):
     canon = f"locations/{svc['slug']}/index.html"
-    title = f"{svc['name']} — MN, ND, WI & MT | Edge Enterprise LLC"
-    desc = f"{svc['desc']} Serving {len(CITIES)} cities across Minnesota, North Dakota, Wisconsin, and Montana."
+    title = f"{svc['name']} — Minnesota, North Dakota & Montana | Edge Enterprise LLC"
+    desc = f"{svc['desc']} Licensed and building in Minnesota, North Dakota, and Montana, with crews that travel across all three states."
     sections = []
-    for st in ("mn", "nd", "wi", "mt"):
+    for st in ("mn", "nd", "mt"):
         state = STATES[st][0]
         cities = sorted(cities_by_state[st], key=lambda c: -c["pop"])
         cards = "\n".join(
@@ -1069,10 +1071,10 @@ CITIES_BY_STATE = {st: [c for c in CITY_DICTS if c["st"] == st] for st in STATES
 
 
 HANDWRITTEN_HUBS = {
-    "appleton-wi.html", "billings-mt.html", "bismarck-nd.html", "bloomington-mn.html",
-    "bozeman-mt.html", "duluth-mn.html", "eau-claire-wi.html", "fargo-nd.html",
-    "grand-forks-nd.html", "great-falls-mt.html", "green-bay-wi.html", "helena-mt.html",
-    "kalispell-mt.html", "madison-wi.html", "milwaukee-wi.html", "minneapolis-mn.html",
+    "billings-mt.html", "bismarck-nd.html", "bloomington-mn.html",
+    "bozeman-mt.html", "duluth-mn.html", "fargo-nd.html",
+    "grand-forks-nd.html", "great-falls-mt.html", "helena-mt.html",
+    "kalispell-mt.html", "minneapolis-mn.html",
     "minot-nd.html", "missoula-mt.html", "rochester-mn.html", "st-cloud-mn.html",
     "st-paul-mn.html", "west-fargo-nd.html",
 }
