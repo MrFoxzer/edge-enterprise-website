@@ -92,7 +92,9 @@ if (require.main === module) {
     if (!fs.existsSync(path.join(out, must))) { console.error('build-site: missing ' + must); process.exit(1); }
   }
   const pages = published.filter((f) => /\.html$/i.test(f)).length;
-  if (pages < 1400) { console.error('build-site: only ' + pages + ' pages, refusing to publish'); process.exit(1); }
+  // Floor sits under the real site (1,226 pages after Wisconsin location pages
+  // were removed) and still refuses a truncated publish.
+  if (pages < 1100) { console.error('build-site: only ' + pages + ' pages, refusing to publish'); process.exit(1); }
   const bad = published.filter((f) => !isPublic(f));
   if (bad.length) { console.error('build-site: internal files in output: ' + bad.join(', ')); process.exit(1); }
   const missing = missingRootRefs(out, published);
